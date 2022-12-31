@@ -23,21 +23,21 @@
 <pre> var validNotificationConfiguration = new NotificationValidator().IsValid();</pre>
  
  ## Customization
- #### Commands : 
+ #### Commands 
  you can pass the custom name for command/commandHandler:
   the default value for CommandName and Handler are : "Command" and "CommandHandler" but you can custom it by bellow code:
  <pre>var validCommandConfiguration = new CommandValidator()
                                    .IsValid(commandNamesEndTo : "something" , 
                                    commandHandlersEndTo : "something");</pre>
 
- #### Query: 
+ #### Query 
  you can pass the custom name for query/queryHandler:
  the default value for QueryName and Handler are : "Query" and "QueryHandler" but you can custom it by bellow code :
  <pre>var validQueryConfiguration = new QueryValidator()
                                   .IsValid(queryNamesEndTo : "something" , 
                                   queryHandlersEndTo : "something");</pre>
  
-  #### Notification: 
+  #### Notification
    you can pass the custom name for notification/notificationHandler:
   the default value for NotificationName and Handler are : "Notification" and "NotificationHandler" but you can custom it by bellow code :
  <pre>
